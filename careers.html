@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<!-- DEVELOPER: Bisma Tahir, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Explorer | CareerLens</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-xl navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-bounding-box-circles"></i>
+                Career<span>Lens</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-xl-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Career Explorer</a>
+
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item active" href="careers.html">Explore Careers</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="data-analyst.html">Data Analyst</a></li>
+                            <li><a class="dropdown-item" href="business-analyst.html">Business Analyst</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skill-gap.html">Skill Analyzer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="insights.html">Insights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Interior Page Header -->
+        <section class="interior-header">
+            <div class="container position-relative">
+
+                <div class="page-breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="bi bi-chevron-right"></i>
+                    Career Explorer
+                </div>
+
+                <span class="section-label">
+                    <i class="bi bi-compass me-2"></i>
+                    DISCOVER YOUR DIRECTION
+                </span>
+
+                <h1>Different paths.<br>
+                    <span class="gradient-text">Endless potential.</span>
+                </h1>
+
+                <p>
+                    Finding the right career starts with understanding your
+                    options. Explore two exciting career paths that connect
+                    business, technology and problem solving.
+                </p>
+
+                <div class="path-counter">
+                    <span class="status-dot"></span>
+                    02 CAREER PATHWAYS AVAILABLE
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Career Selection Cards -->
+        <section class="container py-5">
+
+            <div class="row g-4">
+
+                <!-- Data Analyst -->
+                <div class="col-lg-6">
+                    <article class="card career-card data-career h-100">
+
+                        <div class="career-visual">
+                            <span class="career-id">PATH / 001</span>
+
+                            <div class="orbit orbit-one"></div>
+                            <div class="orbit orbit-two"></div>
+
+                            <div class="career-symbol">
+                                <i class="bi bi-bar-chart-line"></i>
+                            </div>
+
+                            <span class="floating-tag tag-one">SQL</span>
+                            <span class="floating-tag tag-two">Python</span>
+                            <span class="floating-tag tag-three">Excel</span>
+                        </div>
+
+                        <div class="card-body p-4 p-md-5">
+
+                            <span class="career-category">
+                                DATA &amp; TECHNOLOGY
+                            </span>
+
+                            <h2>Data Analyst</h2>
+
+                            <p class="career-tagline">
+                                Turn numbers into meaningful stories.
+                            </p>
+
+                            <p class="career-description">
+                                Data analysts collect, organize and interpret
+                                information to help businesses make better
+                                decisions. They identify patterns, build
+                                dashboards and communicate insights.
+                            </p>
+
+                            <h3 class="skill-heading">CORE SKILLS</h3>
+
+                            <div class="skill-tags">
+                                <span>Excel</span>
+                                <span>SQL</span>
+                                <span>Python</span>
+                                <span>Power BI</span>
+                                <span>Tableau</span>
+                                <span>Statistics</span>
+                            </div>
+
+                            <div class="career-fit">
+                                <i class="bi bi-lightning-charge"></i>
+                                <div>
+                                    <strong>Could be a good fit if...</strong>
+                                    <p>You enjoy numbers, discovering patterns,
+                                        solving problems and working with technology.</p>
+                                </div>
+                            </div>
+
+                            <a href="data-analyst.html"
+                                class="btn btn-glow w-100 mt-4">
+                                Explore Data Analytics
+                                <i class="bi bi-arrow-up-right ms-2"></i>
+                            </a>
+
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Business Analyst -->
+                <div class="col-lg-6">
+                    <article class="card career-card business-career h-100">
+
+                        <div class="career-visual">
+                            <span class="career-id">PATH / 002</span>
+
+                            <div class="orbit orbit-one"></div>
+                            <div class="orbit orbit-two"></div>
+
+                            <div class="career-symbol">
+                                <i class="bi bi-diagram-3"></i>
+                            </div>
+
+                            <span class="floating-tag tag-one">Strategy</span>
+                            <span class="floating-tag tag-two">Process</span>
+                            <span class="floating-tag tag-three">Analysis</span>
+                        </div>
+
+                        <div class="card-body p-4 p-md-5">
+
+                            <span class="career-category">
+                                BUSINESS &amp; STRATEGY
+                            </span>
+
+                            <h2>Business Analyst</h2>
+
+                            <p class="career-tagline">
+                                Connect problems with better solutions.
+                            </p>
+
+                            <p class="career-description">
+                                Business analysts identify business needs,
+                                gather requirements and recommend improvements.
+                                They connect people, processes and technology
+                                to help organizations work more effectively.
+                            </p>
+
+                            <h3 class="skill-heading">CORE SKILLS</h3>
+
+                            <div class="skill-tags">
+                                <span>Communication</span>
+                                <span>Excel</span>
+                                <span>Requirements</span>
+                                <span>Documentation</span>
+                                <span>Process Analysis</span>
+                            </div>
+
+                            <div class="career-fit">
+                                <i class="bi bi-lightning-charge"></i>
+                                <div>
+                                    <strong>Could be a good fit if...</strong>
+                                    <p>You enjoy understanding business problems,
+                                        working with people and improving processes.</p>
+                                </div>
+                            </div>
+
+                            <a href="business-analyst.html"
+                                class="btn btn-cyan w-100 mt-4">
+                                Explore Business Analytics
+                                <i class="bi bi-arrow-up-right ms-2"></i>
+                            </a>
+
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Career Comparison -->
+        <section class="container py-5">
+
+            <div class="section-heading">
+                <span class="section-label">SIDE-BY-SIDE COMPARISON</span>
+
+                <h2>Find your <span class="gradient-text">fit.</span></h2>
+
+                <p>
+                    Both careers involve problem solving, but their
+                    responsibilities and daily activities can be different.
+                </p>
+            </div>
+
+            <div class="comparison-panel mt-4">
+
+                <div class="table-responsive">
+                    <table class="table comparison-table align-middle mb-0">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Category</th>
+                                <th scope="col">
+                                    <i class="bi bi-bar-chart-line me-2"></i>
+                                    Data Analyst
+                                </th>
+                                <th scope="col">
+                                    <i class="bi bi-diagram-3 me-2"></i>
+                                    Business Analyst
+                                </th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Primary Focus</th>
+                                <td>Data and insights</td>
+                                <td>Business needs and solutions</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Daily Activities</th>
+                                <td>Analyzing data and creating reports</td>
+                                <td>Gathering requirements and improving processes</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Common Tools</th>
+                                <td>SQL, Excel, Python, Power BI</td>
+                                <td>Excel, Jira, Visio, PowerPoint</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Technical Focus</th>
+                                <td>Data manipulation and visualization</td>
+                                <td>Systems and business process analysis</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Communication</th>
+                                <td>Presenting analytical findings</td>
+                                <td>Collaborating with stakeholders</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Example Project</th>
+                                <td>Creating a sales dashboard</td>
+                                <td>Redesigning an inventory process</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Shared Skills</th>
+                                <td colspan="2" class="text-center">
+                                    Problem solving, critical thinking,
+                                    communication and analytical thinking
+                                </td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </div>
+
+            <p class="comparison-note mt-3">
+                <i class="bi bi-info-circle me-2"></i>
+                Responsibilities and tools may vary depending on the employer.
+            </p>
+
+        </section>
+
+        <!-- Next Step -->
+        <section class="container py-5">
+
+            <div class="cta-section text-center">
+                <span class="section-label">WHAT COMES NEXT?</span>
+
+                <h2>Know your strengths.<br>
+                    <span class="gradient-text">Discover your gaps.</span>
+                </h2>
+
+                <p>
+                    Already interested in one of these careers?
+                    Find out which skills you have and what to learn next.
+                </p>
+
+                <a href="skill-gap.html" class="btn btn-glow">
+                    Launch Skill Gap Analyzer
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Sticky Footer -->
+    <footer class="footer mt-auto py-4">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <strong>Career<span class="gradient-text">Lens</span></strong>
+                    <p class="mb-0">&copy; 2026 Bisma Tahir. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="about.html#terms">Terms of Use</a>
+                    <a href="about.html#privacy">Privacy</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>

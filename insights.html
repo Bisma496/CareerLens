@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<!-- DEVELOPER: Bisma Tahir, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Market Insights | CareerLens</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-xl navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-bounding-box-circles"></i>
+                Career<span>Lens</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-xl-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Career Explorer</a>
+
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item active" href="careers.html">Explore Careers</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="data-analyst.html">Data Analyst</a></li>
+                            <li><a class="dropdown-item" href="business-analyst.html">Business Analyst</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skill-gap.html">Skill Analyzer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="insights.html">Insights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+
+
+<main class="insights-page">
+
+    <section class="interior-header">
+        <div class="container">
+
+            <div class="page-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="bi bi-chevron-right"></i>
+                Job Market Insights
+            </div>
+
+            <span class="section-label">
+                <i class="bi bi-activity me-2"></i>
+                CAREER MARKET INTELLIGENCE
+            </span>
+
+            <h1>Beyond the numbers.<br>
+                <span class="gradient-text">See the opportunities.</span>
+            </h1>
+
+            <p>
+                Explore career trends, compare earning potential,
+                discover valuable skills and understand the
+                changing world of work.
+            </p>
+
+            <div class="path-counter">
+                <span class="status-dot"></span>
+                INTERACTIVE MARKET DASHBOARD
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Dashboard Controls -->
+
+    <section class="container py-5">
+
+        <div class="market-toolbar">
+
+            <div>
+                <span class="section-label">MARKET OVERVIEW</span>
+                <h2 class="mt-2">Career Intelligence Dashboard</h2>
+                <p>Explore illustrative career market scenarios.</p>
+            </div>
+
+            <div>
+                <label for="marketCareer" class="form-label">
+                    Select Career
+                </label>
+
+                <select id="marketCareer" class="form-select market-select">
+                    <option value="data">Data Analyst</option>
+                    <option value="business">Business Analyst</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-sm-6 col-xl-3">
+                <div class="card market-stat h-100">
+                    <div class="market-stat-icon">
+                        <i class="bi bi-currency-dollar"></i>
+                    </div>
+                    <span>Example Annual Salary</span>
+                    <h2 id="marketSalary">$85,000</h2>
+                    <small>Illustrative midpoint</small>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3">
+                <div class="card market-stat h-100">
+                    <div class="market-stat-icon cyan-icon">
+                        <i class="bi bi-graph-up-arrow"></i>
+                    </div>
+                    <span>Example Growth</span>
+                    <h2 id="marketGrowth">18%</h2>
+                    <small>Hypothetical growth scenario</small>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3">
+                <div class="card market-stat h-100">
+                    <div class="market-stat-icon green-icon">
+                        <i class="bi bi-laptop"></i>
+                    </div>
+                    <span>Remote Opportunities</span>
+                    <h2 id="marketRemote">35%</h2>
+                    <small>Example work distribution</small>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-xl-3">
+                <div class="card market-stat h-100">
+                    <div class="market-stat-icon yellow-icon">
+                        <i class="bi bi-lightning-charge"></i>
+                    </div>
+                    <span>Featured Skill</span>
+                    <h2 id="marketTopSkill">SQL</h2>
+                    <small>Recommended learning focus</small>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Dashboard Charts -->
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-lg-7">
+
+                <div class="card market-panel h-100">
+
+                    <span class="section-label">EARNING POTENTIAL</span>
+
+                    <h3 class="mt-3">Salary by Experience</h3>
+
+                    <p>Illustrative annual salaries in USD.</p>
+
+                    <div class="salary-chart">
+
+                        <div class="salary-column">
+                            <span id="entrySalary">$60K</span>
+                            <div class="salary-track">
+                                <div id="entryBar"
+                                    class="salary-bar"
+                                    style="height:40%">
+                                </div>
+                            </div>
+                            <small>Entry Level</small>
+                        </div>
+
+                        <div class="salary-column">
+                            <span id="midSalary">$85K</span>
+                            <div class="salary-track">
+                                <div id="midBar"
+                                    class="salary-bar"
+                                    style="height:57%">
+                                </div>
+                            </div>
+                            <small>Mid Level</small>
+                        </div>
+
+                        <div class="salary-column">
+                            <span id="seniorSalary">$120K</span>
+                            <div class="salary-track">
+                                <div id="seniorBar"
+                                    class="salary-bar"
+                                    style="height:80%">
+                                </div>
+                            </div>
+                            <small>Senior Level</small>
+                        </div>
+
+                    </div>
+
+                    <div class="chart-legend">
+                        <span></span>
+                        Example annual salary
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-5">
+
+                <div class="card market-panel h-100">
+
+                    <span class="section-label">THE FUTURE OF WORK</span>
+
+                    <h3 class="mt-3">Work Environment</h3>
+
+                    <p>Example distribution of work arrangements.</p>
+
+                    <div class="work-donut" id="workDonut">
+                        <div class="donut-center">
+                            <i class="bi bi-globe2"></i>
+                            <strong>Work</strong>
+                            <small>Models</small>
+                        </div>
+                    </div>
+
+                    <div class="work-legend">
+
+                        <div>
+                            <span class="legend-dot remote-dot"></span>
+                            Remote
+                            <strong id="remotePercent">35%</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-dot hybrid-dot"></span>
+                            Hybrid
+                            <strong id="hybridPercent">45%</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-dot onsite-dot"></span>
+                            On-site
+                            <strong id="onsitePercent">20%</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Skills and Career Comparison -->
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-lg-7">
+
+                <div class="card market-panel h-100">
+
+                    <span class="section-label">SKILL INTELLIGENCE</span>
+
+                    <h3 class="mt-3">Priority Skills</h3>
+
+                    <p>
+                        Example learning priorities for your selected career.
+                    </p>
+
+                    <div id="marketSkills"></div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-5">
+
+                <div class="card market-panel h-100">
+
+                    <span class="section-label">CAREER SPOTLIGHT</span>
+
+                    <div class="market-spotlight-icon">
+                        <i id="spotlightIcon" class="bi bi-bar-chart-line"></i>
+                    </div>
+
+                    <h3 id="spotlightTitle">Data Analyst</h3>
+
+                    <p id="spotlightDescription">
+                        Transform complex data into meaningful insights
+                        that support better business decisions.
+                    </p>
+
+                    <div class="analyzer-divider"></div>
+
+                    <h4>Potential Job Titles</h4>
+
+                    <div class="skill-tags" id="marketJobTitles">
+                    </div>
+
+                    <a href="data-analyst.html"
+                        id="marketCareerLink"
+                        class="btn btn-glow mt-4">
+
+                        Explore Career
+                        <i class="bi bi-arrow-up-right ms-2"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Data Disclaimer -->
+
+        <div class="market-disclaimer mt-4">
+            <i class="bi bi-info-circle"></i>
+
+            <div>
+                <strong>Understanding this dashboard</strong>
+
+                <p class="mb-0">
+                    All numerical values are fictional examples created
+                    for educational and website demonstration purposes.
+                    They are not live job market statistics or salary predictions.
+                    Actual opportunities vary by location, experience and employer.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Industries -->
+
+    <section class="container py-5">
+
+        <div class="section-heading">
+
+            <span class="section-label">EXPLORE THE POSSIBILITIES</span>
+
+            <h2>One skill set.
+                <span class="gradient-text">Many industries.</span>
+            </h2>
+
+            <p>
+                Analytical and business skills can open doors
+                across a variety of industries.
+            </p>
+
+        </div>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card industry-card h-100">
+                    <div class="tech-icon" style="color:#a78bfa">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <h3>Technology</h3>
+                    <span class="tech-level">DIGITAL INNOVATION</span>
+                    <p>
+                        Improve digital products, analyze user behavior
+                        and support technology-driven decisions.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card industry-card h-100">
+                    <div class="tech-icon" style="color:#34d399">
+                        <i class="bi bi-bank"></i>
+                    </div>
+                    <h3>Finance</h3>
+                    <span class="tech-level">FINANCIAL INTELLIGENCE</span>
+                    <p>
+                        Evaluate financial performance, identify risks
+                        and improve business reporting.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card industry-card h-100">
+                    <div class="tech-icon" style="color:#fb7185">
+                        <i class="bi bi-heart-pulse"></i>
+                    </div>
+                    <h3>Healthcare</h3>
+                    <span class="tech-level">MEANINGFUL IMPACT</span>
+                    <p>
+                        Support operational efficiency, healthcare
+                        reporting and improved service delivery.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card industry-card h-100">
+                    <div class="tech-icon" style="color:#22d3ee">
+                        <i class="bi bi-cart3"></i>
+                    </div>
+                    <h3>Retail</h3>
+                    <span class="tech-level">CUSTOMER INTELLIGENCE</span>
+                    <p>
+                        Analyze sales, customer preferences,
+                        inventory and product performance.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card industry-card h-100">
+                    <div class="tech-icon" style="color:#fbbf24">
+                        <i class="bi bi-truck"></i>
+                    </div>
+                    <h3>Supply Chain</h3>
+                    <span class="tech-level">OPERATIONAL EXCELLENCE</span>
+                    <p>
+                        Improve logistics, forecast demand
+                        and optimize business processes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card industry-card h-100">
+                    <div class="tech-icon" style="color:#60a5fa">
+                        <i class="bi bi-buildings"></i>
+                    </div>
+                    <h3>Consulting</h3>
+                    <span class="tech-level">STRATEGIC SOLUTIONS</span>
+                    <p>
+                        Help organizations solve complex problems
+                        and identify opportunities for growth.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Research Resources -->
+
+    <section class="container py-5">
+
+        <div class="cta-section text-center">
+
+            <span class="section-label">STAY INFORMED</span>
+
+            <h2>Make informed decisions.<br>
+                <span class="gradient-text">Build your future.</span>
+            </h2>
+
+            <p>
+                Explore official labor market resources or
+                discover which skills you should develop next.
+            </p>
+
+            <a href="https://www.bls.gov/ooh/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-custom">
+
+                Official Labor Statistics
+                <i class="bi bi-box-arrow-up-right ms-2"></i>
+
+            </a>
+
+            <a href="skill-gap.html"
+                class="btn btn-glow ms-md-2 mt-2 mt-md-0">
+
+                Analyze My Skills
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <!-- Sticky Footer -->
+    <footer class="footer mt-auto py-4">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <strong>Career<span class="gradient-text">Lens</span></strong>
+                    <p class="mb-0">&copy; 2026 Bisma Tahir. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="about.html#terms">Terms of Use</a>
+                    <a href="about.html#privacy">Privacy</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>

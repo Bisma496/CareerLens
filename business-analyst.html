@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<!-- DEVELOPER: Bisma Tahir, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Analyst | CareerLens</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-xl navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-bounding-box-circles"></i>
+                Career<span>Lens</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-xl-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Career Explorer</a>
+
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item active" href="careers.html">Explore Careers</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="data-analyst.html">Data Analyst</a></li>
+                            <li><a class="dropdown-item" href="business-analyst.html">Business Analyst</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skill-gap.html">Skill Analyzer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="insights.html">Insights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+<main class="business-career">
+
+    <section class="interior-header">
+        <div class="container">
+            <div class="page-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="bi bi-chevron-right"></i>
+                <a href="careers.html">Career Explorer</a>
+                <i class="bi bi-chevron-right"></i>
+                Business Analyst
+            </div>
+
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <span class="section-label">CAREER PROFILE / 002</span>
+
+                    <h1>See the problem.<br>
+                        <span class="gradient-text">Shape the solution.</span>
+                    </h1>
+
+                    <p>
+                        Business analysts connect people, processes and
+                        technology. They identify opportunities for improvement
+                        and transform business challenges into practical solutions.
+                    </p>
+
+                    <div class="skill-tags mt-4">
+                        <span>Business Strategy</span>
+                        <span>Process Improvement</span>
+                        <span>Technology</span>
+                    </div>
+
+                    <a href="skill-gap.html" class="btn btn-cyan">
+                        Analyze My Skills
+                        <i class="bi bi-arrow-up-right ms-2"></i>
+                    </a>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="profile-visual">
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+
+                        <div class="career-symbol">
+                            <i class="bi bi-diagram-3"></i>
+                        </div>
+
+                        <span class="floating-tag tag-one">STRATEGY</span>
+                        <span class="floating-tag tag-two">SYSTEMS</span>
+                        <span class="floating-tag tag-three">SOLUTIONS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Analysis Workflow -->
+
+    <section class="container py-5">
+        <div class="section-heading">
+            <span class="section-label">THE BUSINESS MINDSET</span>
+
+            <h2>From challenges to
+                <span class="gradient-text">opportunities.</span>
+            </h2>
+
+            <p>Discover how business analysts approach organizational problems.</p>
+        </div>
+
+        <div class="row g-3 mt-4">
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card workflow-card h-100">
+                    <span class="step-number">01</span>
+                    <i class="bi bi-search"></i>
+                    <h3>Discover</h3>
+                    <p>Identify business problems and understand stakeholder needs.</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card workflow-card h-100">
+                    <span class="step-number">02</span>
+                    <i class="bi bi-clipboard-check"></i>
+                    <h3>Define</h3>
+                    <p>Gather requirements and establish clear business objectives.</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card workflow-card h-100">
+                    <span class="step-number">03</span>
+                    <i class="bi bi-diagram-3"></i>
+                    <h3>Design</h3>
+                    <p>Evaluate alternatives and recommend improved processes or systems.</p>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-3">
+                <div class="card workflow-card h-100">
+                    <span class="step-number">04</span>
+                    <i class="bi bi-check2-circle"></i>
+                    <h3>Evaluate</h3>
+                    <p>Measure results and determine whether the solution meets business goals.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Professional Skills -->
+
+    <section class="container py-5">
+        <div class="section-heading">
+            <span class="section-label">YOUR PROFESSIONAL TOOLKIT</span>
+
+            <h2>Build skills that
+                <span class="gradient-text">drive change.</span>
+            </h2>
+        </div>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card h-100">
+                    <div class="tech-icon" style="color:#22d3ee">
+                        <i class="bi bi-people"></i>
+                    </div>
+                    <h3>Communication</h3>
+                    <span class="tech-level">CORE SKILL</span>
+                    <p>Collaborate with stakeholders, conduct interviews and communicate requirements clearly.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card h-100">
+                    <div class="tech-icon" style="color:#a78bfa">
+                        <i class="bi bi-clipboard-data"></i>
+                    </div>
+                    <h3>Requirements Gathering</h3>
+                    <span class="tech-level">BUSINESS ANALYSIS</span>
+                    <p>Understand what users need and translate those needs into documented requirements.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card h-100">
+                    <div class="tech-icon" style="color:#34d399">
+                        <i class="bi bi-file-earmark-spreadsheet"></i>
+                    </div>
+                    <h3>Microsoft Excel</h3>
+                    <span class="tech-level">DATA ANALYSIS</span>
+                    <p>Analyze business performance, compare costs and organize information.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card h-100">
+                    <div class="tech-icon" style="color:#60a5fa">
+                        <i class="bi bi-kanban"></i>
+                    </div>
+                    <h3>Jira</h3>
+                    <span class="tech-level">PROJECT MANAGEMENT</span>
+                    <p>Track requirements, organize tasks and collaborate with development teams.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card h-100">
+                    <div class="tech-icon" style="color:#fbbf24">
+                        <i class="bi bi-bezier2"></i>
+                    </div>
+                    <h3>Process Mapping</h3>
+                    <span class="tech-level">SYSTEMS ANALYSIS</span>
+                    <p>Use flowcharts and diagrams to understand and improve business processes.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card tech-card h-100">
+                    <div class="tech-icon" style="color:#fb923c">
+                        <i class="bi bi-building-gear"></i>
+                    </div>
+                    <h3>ERP Systems</h3>
+                    <span class="tech-level">ENTERPRISE TECHNOLOGY</span>
+                    <p>Understand how systems such as SAP connect finance, inventory and business operations.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Business Case Study -->
+
+    <section class="container py-5">
+        <div class="project-showcase business-showcase">
+
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <span class="section-label">PORTFOLIO LAB / 002</span>
+
+                    <h2 class="mt-3">Smarter Inventory Management</h2>
+
+                    <p class="career-description">
+                        Imagine a retail company struggling with product
+                        shortages, excess inventory and inefficient manual
+                        tracking. A business analyst could investigate these
+                        problems and recommend a better inventory system.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Requirements</span>
+                        <span>Process Mapping</span>
+                        <span>ERP</span>
+                    </div>
+
+                    <h4>Project objectives</h4>
+
+                    <ul class="project-list">
+                        <li>Identify weaknesses in the existing process.</li>
+                        <li>Gather employee and management requirements.</li>
+                        <li>Design an improved inventory workflow.</li>
+                        <li>Define measurable success criteria.</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="sample-dashboard">
+
+                        <span class="section-label">PROCESS TRANSFORMATION</span>
+
+                        <div class="process-label old-process mt-4">
+                            <i class="bi bi-exclamation-circle"></i>
+                            CURRENT PROCESS
+                        </div>
+
+                        <div class="process-node old-node">
+                            Manual Inventory Count
+                        </div>
+
+                        <div class="process-arrow">
+                            <i class="bi bi-arrow-down"></i>
+                        </div>
+
+                        <div class="process-node old-node">
+                            Spreadsheet Updates
+                        </div>
+
+                        <div class="process-arrow">
+                            <i class="bi bi-arrow-down"></i>
+                        </div>
+
+                        <div class="process-node old-node">
+                            Delayed Stock Decisions
+                        </div>
+
+                        <div class="transformation-divider">
+                            <i class="bi bi-arrow-down-circle"></i>
+                            OPTIMIZATION
+                        </div>
+
+                        <div class="process-label new-process">
+                            <i class="bi bi-check-circle"></i>
+                            PROPOSED PROCESS
+                        </div>
+
+                        <div class="process-node new-node">
+                            Digital Inventory Tracking
+                        </div>
+
+                        <div class="process-arrow">
+                            <i class="bi bi-arrow-down"></i>
+                        </div>
+
+                        <div class="process-node new-node">
+                            Automated Stock Alerts
+                        </div>
+
+                        <div class="process-arrow">
+                            <i class="bi bi-arrow-down"></i>
+                        </div>
+
+                        <div class="process-node new-node">
+                            Faster Inventory Decisions
+                        </div>
+
+                        <p class="comparison-note mt-4 mb-0">
+                            Illustrative business case, not actual company results.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Roadmap -->
+
+    <section class="container py-5">
+
+        <div class="section-heading">
+            <span class="section-label">YOUR LEARNING JOURNEY</span>
+
+            <h2>Think strategically.
+                <span class="gradient-text">Act effectively.</span>
+            </h2>
+
+            <p>Explore each stage of your business analysis learning journey.</p>
+        </div>
+
+        <div class="accordion career-roadmap business-roadmap mt-4" id="businessRoadmap">
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#businessStage1"
+                        aria-expanded="true" aria-controls="businessStage1">
+                        LEVEL 01 — Understand Business Fundamentals
+                    </button>
+                </h3>
+
+                <div id="businessStage1" class="accordion-collapse collapse show"
+                    data-bs-parent="#businessRoadmap">
+                    <div class="accordion-body">
+                        Learn how organizations operate, including business
+                        functions, financial fundamentals and information systems.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#businessStage2"
+                        aria-expanded="false" aria-controls="businessStage2">
+                        LEVEL 02 — Master Requirements Gathering
+                    </button>
+                </h3>
+
+                <div id="businessStage2" class="accordion-collapse collapse"
+                    data-bs-parent="#businessRoadmap">
+                    <div class="accordion-body">
+                        Practice stakeholder interviews, user stories,
+                        functional requirements and documentation.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#businessStage3"
+                        aria-expanded="false" aria-controls="businessStage3">
+                        LEVEL 03 — Learn Process Modeling
+                    </button>
+                </h3>
+
+                <div id="businessStage3" class="accordion-collapse collapse"
+                    data-bs-parent="#businessRoadmap">
+                    <div class="accordion-body">
+                        Create flowcharts, use case diagrams and process maps.
+                        Compare current and proposed business processes.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#businessStage4"
+                        aria-expanded="false" aria-controls="businessStage4">
+                        LEVEL 04 — Explore Business Technology
+                    </button>
+                </h3>
+
+                <div id="businessStage4" class="accordion-collapse collapse"
+                    data-bs-parent="#businessRoadmap">
+                    <div class="accordion-body">
+                        Develop experience with Excel, SQL, Jira and enterprise
+                        systems. Understand Agile development and project management.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#businessStage5"
+                        aria-expanded="false" aria-controls="businessStage5">
+                        LEVEL 05 — Build Your Professional Portfolio
+                    </button>
+                </h3>
+
+                <div id="businessStage5" class="accordion-collapse collapse"
+                    data-bs-parent="#businessRoadmap">
+                    <div class="accordion-body">
+                        Complete business case studies, document requirements,
+                        design process improvements and prepare for internships.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+
+    <section class="container py-5">
+        <div class="cta-section text-center">
+
+            <span class="section-label">YOUR NEXT CHAPTER</span>
+
+            <h2>Great solutions begin<br>
+                <span class="gradient-text">with better questions.</span>
+            </h2>
+
+            <p>Discover your strengths and start building your business analysis skills.</p>
+
+            <a href="skill-gap.html" class="btn btn-cyan">
+                Check My Skills
+                <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+            <a href="resources.html" class="btn btn-outline-custom ms-md-2 mt-2 mt-md-0">
+                Learning Resources
+            </a>
+
+        </div>
+    </section>
+<section class="container py-5">
+    <img src="images/business-analytics.svg"
+         alt="Business strategy and process optimization diagram"
+         class="img-fluid rounded-4 w-100"
+         loading="lazy">
+</section>
+</main>
+
+
+
+    <!-- Sticky Footer -->
+    <footer class="footer mt-auto py-4">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <strong>Career<span class="gradient-text">Lens</span></strong>
+                    <p class="mb-0">&copy; 2026 Bisma Tahir. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="about.html#terms">Terms of Use</a>
+                    <a href="about.html#privacy">Privacy</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>

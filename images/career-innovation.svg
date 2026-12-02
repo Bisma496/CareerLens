@@ -1,0 +1,121 @@
+
+<!-- DEVELOPER: Bisma Tahir, IS117-001, Fall 2026 -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 800 450">
+
+    <defs>
+        <linearGradient id="bg" x2="1" y2="1">
+            <stop stop-color="#0b0e19"/>
+            <stop offset="1" stop-color="#24183d"/>
+        </linearGradient>
+
+        <linearGradient id="accent" x2="1" y2="0">
+            <stop stop-color="#a78bfa"/>
+            <stop offset="1" stop-color="#22d3ee"/>
+        </linearGradient>
+
+        <pattern id="grid" width="35" height="35"
+                 patternUnits="userSpaceOnUse">
+            <path d="M35 0H0V35" fill="none"
+                  stroke="#ffffff" opacity=".05"/>
+        </pattern>
+
+        <radialGradient id="glow">
+            <stop stop-color="#8b5cf6" stop-opacity=".25"/>
+            <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+        </radialGradient>
+    </defs>
+
+    <rect width="800" height="450" rx="24" fill="url(#bg)"/>
+    <rect width="800" height="450" rx="24" fill="url(#grid)"/>
+
+    <circle cx="400" cy="220" r="210" fill="url(#glow)"/>
+
+    <g font-family="Arial, sans-serif">
+
+        <text x="40" y="45" fill="#22d3ee"
+              font-size="13" letter-spacing="3">
+            CAREERLENS / THE FUTURE OF LEARNING
+        </text>
+
+        <g fill="none" stroke="#7653ce" opacity=".5">
+            <circle cx="400" cy="220" r="100"/>
+            <circle cx="400" cy="220" r="145"
+                    stroke-dasharray="5 7"/>
+            <circle cx="400" cy="220" r="180"/>
+        </g>
+
+        <g stroke="#a78bfa" stroke-dasharray="5 5"
+           opacity=".6">
+            <path d="M190 125L330 190"/>
+            <path d="M610 125L470 190"/>
+            <path d="M190 320L330 250"/>
+            <path d="M610 320L470 250"/>
+        </g>
+
+        <rect x="315" y="135" width="170" height="170"
+              rx="30" fill="#211a3b" stroke="#a78bfa"
+              stroke-width="2"/>
+
+        <rect x="372" y="165" width="56" height="56"
+              fill="none" stroke="url(#accent)"
+              stroke-width="4"/>
+
+        <g fill="#211a3b" stroke="#a78bfa"
+           stroke-width="3">
+            <circle cx="372" cy="165" r="6"/>
+            <circle cx="428" cy="165" r="6"/>
+            <circle cx="372" cy="221" r="6"/>
+            <circle cx="428" cy="221" r="6"/>
+        </g>
+
+        <text x="400" y="265" fill="#ffffff"
+              font-size="24" font-weight="bold"
+              text-anchor="middle">Career<tspan
+              fill="#a78bfa">Lens</tspan></text>
+
+        <rect x="40" y="85" width="180" height="80"
+              rx="14" fill="#15182b" stroke="#7653ce"/>
+
+        <text x="60" y="115" fill="#a78bfa"
+              font-size="12">01 / EXPLORE</text>
+
+        <text x="60" y="140" fill="#ffffff"
+              font-size="18" font-weight="bold">Possibilities</text>
+
+        <rect x="580" y="85" width="180" height="80"
+              rx="14" fill="#112331" stroke="#22d3ee"/>
+
+        <text x="600" y="115" fill="#22d3ee"
+              font-size="12">02 / LEARN</text>
+
+        <text x="600" y="140" fill="#ffffff"
+              font-size="18" font-weight="bold">New Skills</text>
+
+        <rect x="40" y="280" width="180" height="80"
+              rx="14" fill="#112331" stroke="#22d3ee"/>
+
+        <text x="60" y="310" fill="#22d3ee"
+              font-size="12">03 / BUILD</text>
+
+        <text x="60" y="335" fill="#ffffff"
+              font-size="18" font-weight="bold">Confidence</text>
+
+        <rect x="580" y="280" width="180" height="80"
+              rx="14" fill="#15182b" stroke="#7653ce"/>
+
+        <text x="600" y="310" fill="#a78bfa"
+              font-size="12">04 / ACHIEVE</text>
+
+        <text x="600" y="335" fill="#ffffff"
+              font-size="18" font-weight="bold">Your Future</text>
+
+        <text x="400" y="420" fill="url(#accent)"
+              font-size="15" font-weight="bold"
+              text-anchor="middle" letter-spacing="3">
+            DISCOVER. DEVELOP. BECOME.
+        </text>
+
+    </g>
+</svg>

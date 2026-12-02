@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<!-- DEVELOPER: Bisma Tahir, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerLens | Your Future in Focus</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-xl navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-bounding-box-circles"></i>
+                Career<span>Lens</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-xl-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Career Explorer
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="careers.html">Explore Careers</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="data-analyst.html">Data Analyst</a></li>
+                            <li><a class="dropdown-item" href="business-analyst.html">Business Analyst</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="skill-gap.html">Skill Analyzer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="insights.html">Insights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="resources.html">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="glow glow-purple"></div>
+            <div class="glow glow-cyan"></div>
+
+            <div class="container position-relative">
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+                        <div class="eyebrow">
+                            <span class="status-dot"></span>
+                            THE NEXT GENERATION OF CAREER EXPLORATION
+                        </div>
+
+                        <h1 class="hero-title">
+                            Your future.<br>
+                            <span class="gradient-text">In focus.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Stop guessing your next move. Explore career paths,
+                            discover your skill gaps, and build a roadmap toward
+                            the future you want.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="careers.html" class="btn btn-glow">
+                                Explore Careers
+                                <i class="bi bi-arrow-up-right ms-2"></i>
+                            </a>
+
+                            <a href="skill-gap.html" class="btn btn-outline-custom">
+                                Analyze My Skills
+                            </a>
+                        </div>
+
+                        <div class="hero-note mt-4">
+                            <i class="bi bi-stars"></i>
+                            Built for curious minds and future professionals.
+                        </div>
+                    </div>
+
+                    <!-- Floating Dashboard -->
+                    <div class="col-lg-6">
+                        <div class="dashboard">
+
+                            <div class="dashboard-header">
+                                <div class="d-flex gap-2">
+                                    <span class="window-dot red"></span>
+                                    <span class="window-dot yellow"></span>
+                                    <span class="window-dot green"></span>
+                                </div>
+                                <small>CAREER INTELLIGENCE</small>
+                                <i class="bi bi-activity"></i>
+                            </div>
+
+                            <div class="dashboard-body">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <div>
+                                        <small class="muted">YOUR CAREER PATH</small>
+                                        <h4 class="mt-2">Data Analyst</h4>
+                                    </div>
+                                    <span class="demo-label">DEMO</span>
+                                </div>
+
+                                <div class="row g-3">
+                                    <div class="col-6">
+                                        <div class="metric-card">
+                                            <small>Skill Match</small>
+                                            <div class="skill-ring">
+                                                <span>75%</span>
+                                            </div>
+                                            <small>Example profile</small>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-6">
+                                        <div class="metric-card">
+                                            <small>Learning Progress</small>
+                                            <div class="bar-chart">
+                                                <span style="height: 25%"></span>
+                                                <span style="height: 45%"></span>
+                                                <span style="height: 38%"></span>
+                                                <span style="height: 65%"></span>
+                                                <span style="height: 80%"></span>
+                                                <span style="height: 100%"></span>
+                                            </div>
+                                            <small>Keep growing</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="dashboard-skills mt-4">
+                                    <div class="d-flex justify-content-between">
+                                        <span>Excel</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="progress mb-3">
+                                        <div class="progress-bar" style="width: 90%"></div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between">
+                                        <span>SQL</span>
+                                        <span>70%</span>
+                                    </div>
+                                    <div class="progress mb-3">
+                                        <div class="progress-bar" style="width: 70%"></div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between">
+                                        <span>Power BI</span>
+                                        <span>65%</span>
+                                    </div>
+                                    <div class="progress">
+                                        <div class="progress-bar" style="width: 65%"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="dashboard-footer">
+                                <i class="bi bi-info-circle"></i>
+                                Illustrative data for demonstration purposes.
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Strip -->
+        <section class="stats-strip">
+            <div class="container">
+                <div class="row text-center g-4">
+                    <div class="col-6 col-md-3">
+                        <h2>02</h2>
+                        <p>Career Pathways</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2>12+</h2>
+                        <p>Skills to Explore</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2>03</h2>
+                        <p>Work Models</p>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <h2>∞</h2>
+                        <p>Possibilities</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bootstrap Feature Cards -->
+        <section class="features py-5">
+            <div class="container py-4">
+
+                <div class="section-heading mb-5">
+                    <span class="section-label">YOUR DIGITAL CAREER TOOLKIT</span>
+                    <h2>Everything you need.<br>
+                        <span class="gradient-text">One platform.</span>
+                    </h2>
+                    <p>Turn career uncertainty into a clear plan of action.</p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card feature-card h-100">
+                            <div class="card-body">
+                                <div class="feature-icon purple">
+                                    <i class="bi bi-compass"></i>
+                                </div>
+                                <span class="feature-number">01</span>
+                                <h3>Career Explorer</h3>
+                                <p>Discover what different careers involve and find the path that matches your interests.</p>
+                                <a href="careers.html" class="feature-link">
+                                    Explore pathways <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card feature-card h-100">
+                            <div class="card-body">
+                                <div class="feature-icon cyan">
+                                    <i class="bi bi-fingerprint"></i>
+                                </div>
+                                <span class="feature-number">02</span>
+                                <h3>Skill Gap Analyzer</h3>
+                                <p>Compare your current skills with career requirements and identify what to learn next.</p>
+                                <a href="skill-gap.html" class="feature-link">
+                                    Analyze your skills <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card feature-card h-100">
+                            <div class="card-body">
+                                <div class="feature-icon purple">
+                                    <i class="bi bi-graph-up-arrow"></i>
+                                </div>
+                                <span class="feature-number">03</span>
+                                <h3>Market Insights</h3>
+                                <p>Explore career trends, commonly requested skills and different work environments.</p>
+                                <a href="insights.html" class="feature-link">
+                                    View insights <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-7">
+                        <div class="card feature-card h-100">
+                            <div class="card-body">
+                                <div class="feature-icon cyan">
+                                    <i class="bi bi-signpost-split"></i>
+                                </div>
+                                <span class="feature-number">04</span>
+                                <h3>Build Your Roadmap</h3>
+                                <p>Find learning resources, develop practical skills and create projects that prepare you for your next opportunity.</p>
+                                <a href="resources.html" class="feature-link">
+                                    Start learning <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12 col-lg-5">
+                        <div class="card feature-card h-100">
+                            <div class="card-body">
+                                <div class="feature-icon purple">
+                                    <i class="bi bi-lightbulb"></i>
+                                </div>
+                                <span class="feature-number">05</span>
+                                <h3>Our Mission</h3>
+                                <p>Making career exploration less overwhelming and more accessible for students.</p>
+                                <a href="about.html" class="feature-link">
+                                    Our story <i class="bi bi-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="container pb-5">
+            <div class="cta-section text-center">
+                <span class="section-label">YOUR NEXT MOVE</span>
+                <h2>Don't just imagine your future.<br>
+                    <span class="gradient-text">Build it.</span>
+                </h2>
+                <p>Every career begins with a single step.</p>
+                <a href="skill-gap.html" class="btn btn-glow">
+                    Discover Your Potential
+                    <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Sticky Footer -->
+    <footer class="footer mt-auto py-4">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-6">
+                    <strong>Career<span class="gradient-text">Lens</span></strong>
+                    <p class="mb-0">&copy; 2026 Bisma Tahir. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="about.html#terms">Terms of Use</a>
+                    <a href="about.html#privacy">Privacy</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts/main.js"></script>
+
+</body>
+</html>

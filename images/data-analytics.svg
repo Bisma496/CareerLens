@@ -1,0 +1,99 @@
+
+<!-- DEVELOPER: Bisma Tahir, IS117-001, Fall 2026 -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 800 450">
+
+    <defs>
+        <linearGradient id="bg" x2="1" y2="1">
+            <stop stop-color="#0b0e19"/>
+            <stop offset="1" stop-color="#21183d"/>
+        </linearGradient>
+
+        <linearGradient id="bars" x2="0" y2="1">
+            <stop stop-color="#22d3ee"/>
+            <stop offset="1" stop-color="#7c3aed"/>
+        </linearGradient>
+
+        <pattern id="grid" width="35" height="35"
+                 patternUnits="userSpaceOnUse">
+            <path d="M35 0H0V35" fill="none"
+                  stroke="#ffffff" opacity=".05"/>
+        </pattern>
+    </defs>
+
+    <rect width="800" height="450" rx="24" fill="url(#bg)"/>
+    <rect width="800" height="450" rx="24" fill="url(#grid)"/>
+
+    <g font-family="Arial, sans-serif">
+
+        <text x="40" y="45" fill="#22d3ee"
+              font-size="13" letter-spacing="3">
+            CAREERLENS / DATA INTELLIGENCE
+        </text>
+
+        <rect x="40" y="75" width="460" height="330"
+              rx="20" fill="#111628" stroke="#49356c"/>
+
+        <text x="65" y="110" fill="#f1f5f9"
+              font-size="20" font-weight="bold">
+            Performance Analytics
+        </text>
+
+        <g stroke="#334155" stroke-dasharray="5 5">
+            <path d="M75 160H465"/>
+            <path d="M75 210H465"/>
+            <path d="M75 260H465"/>
+            <path d="M75 310H465"/>
+            <path d="M75 360H465"/>
+        </g>
+
+        <g fill="url(#bars)">
+            <rect x="90" y="280" width="38" height="80" rx="5"/>
+            <rect x="150" y="240" width="38" height="120" rx="5"/>
+            <rect x="210" y="255" width="38" height="105" rx="5"/>
+            <rect x="270" y="195" width="38" height="165" rx="5"/>
+            <rect x="330" y="170" width="38" height="190" rx="5"/>
+            <rect x="390" y="135" width="38" height="225" rx="5"/>
+        </g>
+
+        <path d="M109 260L169 220L229 235L289 175L349 150L409 115"
+              fill="none" stroke="#c4b5fd" stroke-width="3"/>
+
+        <rect x="520" y="75" width="240" height="190"
+              rx="20" fill="#111628" stroke="#49356c"/>
+
+        <text x="640" y="108" fill="#94a3b8"
+              font-size="14" text-anchor="middle">
+            DATA ACCURACY
+        </text>
+
+        <circle cx="640" cy="182" r="48"
+                fill="none" stroke="#293047" stroke-width="12"/>
+
+        <circle cx="640" cy="182" r="48"
+                fill="none" stroke="#a78bfa" stroke-width="12"
+                stroke-dasharray="265 302"
+                stroke-linecap="round"
+                transform="rotate(-90 640 182)"/>
+
+        <text x="640" y="192" fill="#ffffff"
+              font-size="30" font-weight="bold"
+              text-anchor="middle">88%</text>
+
+        <rect x="520" y="285" width="240" height="120"
+              rx="20" fill="#111628" stroke="#23566b"/>
+
+        <text x="545" y="320" fill="#22d3ee"
+              font-size="13">DATA INTO DECISIONS</text>
+
+        <text x="545" y="357" fill="#f1f5f9"
+              font-size="25" font-weight="bold">
+            Discover.
+        </text>
+
+        <text x="545" y="382" fill="#a78bfa"
+              font-size="17">Analyze. Transform.</text>
+
+    </g>
+</svg>
